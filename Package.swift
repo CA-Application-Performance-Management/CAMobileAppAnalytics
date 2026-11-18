@@ -32,7 +32,7 @@ let package = Package(
             cSettings: [
                 .headerSearchPath("../CAMobileAppAnalytics/Classes/"),
             ],
-            linkerSettings: [.unsafeFlags(["-ObjC"])]
+            linkerSettings: [.unsafeFlags(["-Xlinker", "-ObjC"])]
         ),
         .binaryTarget(
             name: "CAMobileAppAnalyticsBinary",
