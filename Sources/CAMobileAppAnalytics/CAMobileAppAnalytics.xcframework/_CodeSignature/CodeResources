@@ -10,7 +10,7 @@
 		</data>
 		<key>ios-arm64_arm64e_armv7_armv7s/libCAMobileAppAnalytics.a</key>
 		<data>
-		4713MLSmaJnJQ6MajcpOeMyzcVw=
+		kO/3Y1StACvvHhFis4ql5SGsP+4=
 		</data>
 		<key>ios-arm64_i386_x86_64-simulator/Headers/CAMDOReporter.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64_i386_x86_64-simulator/libCAMobileAppAnalytics.a</key>
 		<data>
-		t39edDAvjy1KPbad/AYlQmfmLz4=
+		J9UNuXFUmPWnOThQsimur1zivXI=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -38,11 +38,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4713MLSmaJnJQ6MajcpOeMyzcVw=
+			kO/3Y1StACvvHhFis4ql5SGsP+4=
 			</data>
 			<key>hash2</key>
 			<data>
-			nU78rzyPhbHlUrtUdzc5qleK5uElcF+ZOakxYU2QNnQ=
+			zI0m/siz5q+z/lRhAoDeda5khitX2xwirwt7nR5CxdY=
 			</data>
 		</dict>
 		<key>ios-arm64_i386_x86_64-simulator/Headers/CAMDOReporter.h</key>
@@ -60,11 +60,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			t39edDAvjy1KPbad/AYlQmfmLz4=
+			J9UNuXFUmPWnOThQsimur1zivXI=
 			</data>
 			<key>hash2</key>
 			<data>
-			zOtRO+iDD3LswH8O8IWY3B0hk9tnWcQzhYGR61wXn2c=
+			1H9sZvBWVPxHQFZDjnUWCEgcRTLF4OPjW2rYF4lxfNk=
 			</data>
 		</dict>
 	</dict>
