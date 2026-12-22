@@ -6,19 +6,19 @@
 	<dict>
 		<key>ios-arm64_arm64e_armv7_armv7s/Headers/CAMDOReporter.h</key>
 		<data>
-		LJqVpnJnO6IYLqfbuSNo1qjZBvQ=
+		4fbinaAeMK9GZwIC1LVIwnu+N1Y=
 		</data>
 		<key>ios-arm64_arm64e_armv7_armv7s/libCAMobileAppAnalytics.a</key>
 		<data>
-		FEhra2r/ppPp2ogahYQF7SAdCLo=
+		/QMELCCkPQ2TlYa06u+Srn5ZYFA=
 		</data>
 		<key>ios-arm64_i386_x86_64-simulator/Headers/CAMDOReporter.h</key>
 		<data>
-		LJqVpnJnO6IYLqfbuSNo1qjZBvQ=
+		4fbinaAeMK9GZwIC1LVIwnu+N1Y=
 		</data>
 		<key>ios-arm64_i386_x86_64-simulator/libCAMobileAppAnalytics.a</key>
 		<data>
-		iVPxuB8I9NrnjQTYlIeYIWeMRVo=
+		eiusxVLODymhmbU1RjgqfSqUZew=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -27,44 +27,44 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			LJqVpnJnO6IYLqfbuSNo1qjZBvQ=
+			4fbinaAeMK9GZwIC1LVIwnu+N1Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			kW92+x+adkxdrEMR/9V+qHmBoof/wCGSQy68mh4wZnY=
+			UlfsNXbFz2i1eU5jiZMhcVTnHiZPQvai/eMQ2rU3LjY=
 			</data>
 		</dict>
 		<key>ios-arm64_arm64e_armv7_armv7s/libCAMobileAppAnalytics.a</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			FEhra2r/ppPp2ogahYQF7SAdCLo=
+			/QMELCCkPQ2TlYa06u+Srn5ZYFA=
 			</data>
 			<key>hash2</key>
 			<data>
-			JJY7ji1NvqJQ1/NJyq9pzolGndz15vVh54F3/Z2vbbs=
+			EzqipNtg5dlxPihhN91SqRtcEGJJhs676Af9k44C84U=
 			</data>
 		</dict>
 		<key>ios-arm64_i386_x86_64-simulator/Headers/CAMDOReporter.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			LJqVpnJnO6IYLqfbuSNo1qjZBvQ=
+			4fbinaAeMK9GZwIC1LVIwnu+N1Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			kW92+x+adkxdrEMR/9V+qHmBoof/wCGSQy68mh4wZnY=
+			UlfsNXbFz2i1eU5jiZMhcVTnHiZPQvai/eMQ2rU3LjY=
 			</data>
 		</dict>
 		<key>ios-arm64_i386_x86_64-simulator/libCAMobileAppAnalytics.a</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			iVPxuB8I9NrnjQTYlIeYIWeMRVo=
+			eiusxVLODymhmbU1RjgqfSqUZew=
 			</data>
 			<key>hash2</key>
 			<data>
-			XWDMw5ZD5ToVEUl44HdOjrg+7zgb9CcYxuBWGo1tkEg=
+			D0MIzlqOzxUMu3mBNc2mWusTB+grKl4agYldUR3pswg=
 			</data>
 		</dict>
 	</dict>
